@@ -1,9 +1,12 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { useEffect, type ReactNode } from "react";
+import { profile } from "../data/portfolio";
 import { ARTICLES } from "./TechnicalWriting";
 import HavenViewArticle from "./articles/HavenViewArticle";
+import HavenViewV2Article from "./articles/HavenViewV2Article";
 
 const ARTICLE_COMPONENTS: Record<string, ReactNode> = {
+  "havenview-v2": <HavenViewV2Article />,
   "havenview-v1": <HavenViewArticle />,
 };
 
@@ -21,7 +24,7 @@ export default function ArticlePage() {
     const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     const previousDescription = description?.content;
 
-    document.title = `${meta.title} | Sean Wotherspoon`;
+    document.title = `${meta.title} | ${profile.name}`;
     if (description) description.content = meta.summary;
 
     return () => {
@@ -52,9 +55,10 @@ export default function ArticlePage() {
         <section className="space-y-5">
           <article className="rounded-2xl bg-paper p-6 md:p-8 shadow-sm ring-1 ring-primary/5 space-y-5">
             <header className="space-y-1">
-              <p className="text-[11px] uppercase tracking-wide text-slate-400">
-                {meta.date}
-              </p>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-[11px] uppercase tracking-wide text-slate-500">
+                <span>{meta.date}</span>
+                <address className="ml-auto text-right not-italic">{profile.name}</address>
+              </div>
               <h1 className="text-xl md:text-2xl font-semibold text-primary">
                 {meta.title}
               </h1>

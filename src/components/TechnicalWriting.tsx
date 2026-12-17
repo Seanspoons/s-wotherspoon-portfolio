@@ -12,6 +12,13 @@ export type Article = {
 
 const ARTICLES: Article[] = [
   {
+    slug: "havenview-v2",
+    title: "HavenView v2 — Self-hosted home security with 24/7 recording",
+    date: "Dec 16, 2026",
+    summary:
+      "How I moved my family’s home security hub from a Raspberry Pi 5 to a dedicated Ubuntu server and added 24/7 recording and a playback timeline for both cameras.",
+  },
+  {
     slug: "havenview-v1",
     title: "HavenView v1 — Raspberry Pi home security hub",
     date: "Dec 7, 2025",

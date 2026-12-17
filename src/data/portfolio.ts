@@ -112,15 +112,15 @@ export const projects: Project[] = [
   {
     id: "havenview",
     title: "HavenView",
-    category: "Privacy-first home security platform",
+    category: "Self-hosted home security platform",
     description:
-      "A LAN-first home security platform integrating ONVIF cameras, go2rtc/WebRTC streaming, a FastAPI backend and local motion recordings. It runs on a dedicated Ubuntu server with configurable retention and secure remote access.",
-    href: "https://seanwotherspoon.ca/articles/havenview-v1",
-    tech: ["FastAPI", "React", "WebRTC", "Docker", "PostgreSQL", "Redis", "Cloudflare"],
-    meta: "2025-present • self-hosted • in active use",
-    hrefText: "Read case study",
-    imgSrc: "/projects/havenview.png",
-    imgAlt: "HavenView Raspberry Pi 5 internal architecture diagram showing Docker services, go2rtc, PostgreSQL, Redis, and storage.",
+      "I built HavenView so my family can watch both cameras live, review motion events and rewind to a specific time. An Ubuntu server records both feeds 24/7 to a 4 TB drive and backs up the footage to an off-site NAS.",
+    href: "/articles/havenview-v2",
+    tech: ["FastAPI", "React", "WebRTC", "go2rtc", "FFmpeg", "PostgreSQL", "Redis", "Docker"],
+    meta: "2025–present • in active use",
+    hrefText: "Read the v2 writeup",
+    imgSrc: "/articles/havenview-hub-ubuntu-server-architecture-v2.svg",
+    imgAlt: "HavenView v2 internal architecture showing how the Ubuntu server streams live video, records both cameras and indexes footage in PostgreSQL.",
   },
 ];
 

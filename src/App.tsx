@@ -24,7 +24,7 @@ function HomePage() {
     if (state?.scrollTo === "articles") {
       // wait one frame so Articles has rendered
       requestAnimationFrame(() => {
-        const el = document.getElementById("articles");
+        const el = document.getElementById("writing");
         if (el) {
           el.scrollIntoView({ behavior: "smooth", block: "start" });
         }

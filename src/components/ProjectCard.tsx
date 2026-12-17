@@ -86,7 +86,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-accent hover:text-accent/80 whitespace-nowrap focus-visible-ring rounded"
-                  aria-label={`Visit the ${title} site`}
+                  aria-label={`${hrefText} for ${title}`}
                 >
                   {hrefText} →
                 </a>

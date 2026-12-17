@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100">
+<rect x="0" y="0" width="1800" height="1100" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="23" y="34" font-size="24" font-weight="400" font-family="Arial" fill="#202020">HavenView System Architecture (v2.0)</text>
+<text x="23" y="63" font-size="19" font-weight="400" font-family="Arial" fill="#505050" font-style="italic">React PWA • Cloudflare • Supabase • Ubuntu Server • WebRTC</text>
+<rect x="65" y="88" width="1670" height="201" rx="23" fill="#FAFAFA" stroke="none" stroke-width="1.6"/>
+<text x="85" y="127" font-size="30" font-weight="700" font-family="Arial" fill="#202020">Clients</text>
+<rect x="65" y="337" width="1670" height="280" rx="23" fill="#E3F2FD" stroke="none" stroke-width="1.6"/>
+<text x="85" y="376" font-size="30" font-weight="700" font-family="Arial" fill="#202020">Cloud / Internet</text>
+<rect x="65" y="684" width="1170" height="363" rx="23" fill="#E0F4E3" stroke="none" stroke-width="1.6"/>
+<text x="85" y="723" font-size="30" font-weight="700" font-family="Arial" fill="#202020">Home LAN / HavenView Hub</text>
+<rect x="294" y="141" width="462" height="109" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M2 2H30V21H2Z M16 21V28 M9 28H23" transform="translate(314 159)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="359" y="184" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Desktop / Laptop Browser</text>
+<text x="316" y="219" font-size="21" font-weight="400" font-family="Arial" fill="#505050">HavenView Web App (PWA)</text>
+<rect x="1044" y="141" width="462" height="109" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M10 1H22Q25 1 25 4V28Q25 31 22 31H10Q7 31 7 28V4Q7 1 10 1Z M15 27H17" transform="translate(1064 159)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="1109" y="184" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Mobile Browser</text>
+<text x="1066" y="219" font-size="21" font-weight="400" font-family="Arial" fill="#505050">HavenView Web App (PWA)</text>
+<rect x="109" y="419" width="422" height="148" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M18 1L3 18H14L13 31L29 12H18Z" transform="translate(129 437)" stroke="#13B77B" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="174" y="462" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Supabase Auth</text>
+<text x="131" y="497" font-size="21" font-weight="400" font-family="Arial" fill="#505050">User sign-in and JWTs</text>
+<text x="131" y="526" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Hub checks camera access</text>
+<rect x="618" y="396" width="563" height="191" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M7 25C-1 25 0 13 7 13C8 2 24 2 25 15C33 15 33 25 26 25Z" transform="translate(638 414)" stroke="#FF811B" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="683" y="439" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Cloudflare</text>
+<text x="640" y="474" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Pages hosts the React PWA</text>
+<text x="640" y="503" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Tunnel connects the web app</text>
+<text x="640" y="532" font-size="21" font-weight="400" font-family="Arial" fill="#505050">to the FastAPI backend</text>
+<rect x="1269" y="419" width="422" height="148" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M11 9H22L18 5M22 9L18 13M21 23H10L14 19M10 23L14 27 M2 4V28M30 4V28" transform="translate(1289 437)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="1334" y="462" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Coturn VPS</text>
+<text x="1291" y="497" font-size="21" font-weight="400" font-family="Arial" fill="#505050">STUN / TURN for WebRTC</text>
+<text x="1291" y="526" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Relays media when needed</text>
+<path d="M524 250 V311 H380 V419" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(380 419) rotate(90.0)" fill="#444"/>
+<path d="M1275 250 L1275 311 L1480 311 L1480 419" stroke="#444" stroke-width="2" fill="none" stroke-dasharray="9 7"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(1480 419) rotate(90.0)" fill="#444"/>
+<path d="M524 311H1275" stroke="#444" stroke-width="2"/>
+<path d="M900 311 L900 396" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(900 396) rotate(90.0)" fill="#444"/>
+<text x="395" y="375" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Sign-in</text>
+<text x="915" y="375" font-size="18" font-weight="400" font-family="Arial" fill="#202020">HTTPS</text>
+<text x="1494" y="375" font-size="18" font-weight="400" font-family="Arial" fill="#202020">ICE / TURN</text>
+<rect x="108" y="762" width="426" height="103" rx="20" fill="#FFF4E1" stroke="#FF811B" stroke-width="1.6"/>
+<path d="M3 6H21V24H3ZM21 12L30 7V23L21 18Z" transform="translate(128 780)" stroke="#FF811B" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="173" y="805" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Reolink RLC-811A</text>
+<text x="130" y="840" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Garage • 4K HEVC over PoE</text>
+<rect x="108" y="899" width="426" height="103" rx="20" fill="#FFF4E1" stroke="#FF811B" stroke-width="1.6"/>
+<path d="M3 6H21V24H3ZM21 12L30 7V23L21 18Z" transform="translate(128 917)" stroke="#FF811B" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="173" y="942" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Reolink Wi-Fi Doorbell</text>
+<text x="130" y="977" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Front door • Portrait H.264</text>
+<rect x="702" y="748" width="488" height="267" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M2 3H30V13H2ZM2 19H30V29H2ZM6 8H9M6 24H9" transform="translate(722 766)" stroke="#389740" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="767" y="791" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Ubuntu Server</text>
+<text x="724" y="826" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Intel Core i7-7700K • 16 GB RAM</text>
+<text x="724" y="855" font-size="21" font-weight="400" font-family="Arial" fill="#505050">FastAPI, PostgreSQL and Redis</text>
+<text x="724" y="884" font-size="21" font-weight="400" font-family="Arial" fill="#505050">go2rtc and WebRTC relays</text>
+<text x="724" y="913" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Continuous recording with FFmpeg</text>
+<text x="724" y="942" font-size="21" font-weight="400" font-family="Arial" fill="#505050">4 TB WD Purple archive</text>
+<path d="M534 815 L702 815" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(702 815) rotate(0.0)" fill="#444"/>
+<path d="M534 951 L702 951" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(702 951) rotate(0.0)" fill="#444"/>
+<text x="594" y="803" font-size="18" font-weight="400" font-family="Arial" fill="#202020">RTSP</text>
+<text x="594" y="939" font-size="18" font-weight="400" font-family="Arial" fill="#202020">RTSP</text>
+<path d="M900 587 L900 748" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(900 748) rotate(90.0)" fill="#444"/>
+<text x="916" y="650" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Cloudflare Tunnel</text>
+<path d="M1480 567 L1480 669 L1123 669 L1123 748" stroke="#444" stroke-width="2" fill="none" stroke-dasharray="9 7"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(1123 748) rotate(90.0)" fill="#444"/>
+<text x="1235" y="656" font-size="18" font-weight="400" font-family="Arial" fill="#202020">WebRTC relay</text>
+<rect x="1308" y="684" width="427" height="363" rx="23" fill="#FAFAFA" stroke="none" stroke-width="1.6"/>
+<text x="1330" y="723" font-size="27" font-weight="700" font-family="Arial" fill="#202020">Off-site Backup</text>
+<rect x="1350" y="796" width="343" height="195" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M2 17L7 5H25L30 17V27H2ZM2 17H30M6 22H9M12 22H14" transform="translate(1370 814)" stroke="#397357" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="1415" y="839" font-size="24" font-weight="700" font-family="Arial" fill="#202020">TerraMaster NAS</text>
+<text x="1372" y="874" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Second copy of footage</text>
+<text x="1372" y="903" font-size="21" font-weight="400" font-family="Arial" fill="#505050">at my condo</text>
+<path d="M1190 901 L1350 901" stroke="#444" stroke-width="2" fill="none" stroke-dasharray="9 7"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(1350 901) rotate(0.0)" fill="#444"/>
+<text x="1238" y="886" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Backup</text>
+</svg>

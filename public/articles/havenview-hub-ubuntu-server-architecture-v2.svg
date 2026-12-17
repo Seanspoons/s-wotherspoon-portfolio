@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100">
+<rect x="0" y="0" width="1800" height="1100" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="23" y="34" font-size="24" font-weight="400" font-family="Arial" fill="#202020">HavenView Hub – Ubuntu Server Internal Architecture (v2.0)</text>
+<text x="23" y="63" font-size="19" font-weight="400" font-family="Arial" fill="#505050" font-style="italic">Docker • FastAPI • go2rtc • WebRTC • FFmpeg • PostgreSQL</text>
+<rect x="65" y="88" width="1670" height="202" rx="23" fill="#E3F2FD" stroke="none" stroke-width="1.6"/>
+<text x="85" y="127" font-size="30" font-weight="700" font-family="Arial" fill="#202020">Camera Devices (RTSP Input)</text>
+<rect x="65" y="336" width="1670" height="417" rx="23" fill="#FAFAFA" stroke="none" stroke-width="1.6"/>
+<text x="85" y="375" font-size="30" font-weight="700" font-family="Arial" fill="#202020">Application &amp; Services</text>
+<rect x="65" y="813" width="1670" height="234" rx="23" fill="#E0F4E3" stroke="none" stroke-width="1.6"/>
+<text x="85" y="852" font-size="30" font-weight="700" font-family="Arial" fill="#202020">Data &amp; System Resources</text>
+<rect x="180" y="151" width="536" height="109" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M3 6H21V24H3ZM21 12L30 7V23L21 18Z" transform="translate(200 169)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="245" y="194" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Garage Camera</text>
+<text x="202" y="229" font-size="21" font-weight="400" font-family="Arial" fill="#505050">3840 × 2160 • HEVC + AAC</text>
+<rect x="1084" y="151" width="536" height="109" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M3 6H21V24H3ZM21 12L30 7V23L21 18Z" transform="translate(1104 169)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="1149" y="194" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Wi-Fi Doorbell</text>
+<text x="1106" y="229" font-size="21" font-weight="400" font-family="Arial" fill="#505050">1920 × 2560 • H.264 + AAC</text>
+<rect x="180" y="407" width="536" height="113" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M11 9H22L18 5M22 9L18 13M21 23H10L14 19M10 23L14 27 M2 4V28M30 4V28" transform="translate(200 425)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="245" y="450" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Garage Viewing Relay</text>
+<text x="202" y="485" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Receives the original garage feed</text>
+<rect x="1084" y="407" width="536" height="113" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M11 9H22L18 5M22 9L18 13M21 23H10L14 19M10 23L14 27 M2 4V28M30 4V28" transform="translate(1104 425)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="1149" y="450" font-size="24" font-weight="700" font-family="Arial" fill="#202020">go2rtc</text>
+<text x="1106" y="485" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Receives the original doorbell feed</text>
+<path d="M448 260 L448 407" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(448 407) rotate(90.0)" fill="#444"/>
+<path d="M1352 260 L1352 407" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(1352 407) rotate(90.0)" fill="#444"/>
+<text x="461" y="319" font-size="18" font-weight="400" font-family="Arial" fill="#202020">RTSP</text>
+<text x="1365" y="318" font-size="18" font-weight="400" font-family="Arial" fill="#202020">RTSP</text>
+<rect x="110" y="605" width="435" height="120" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M11 9H22L18 5M22 9L18 13M21 23H10L14 19M10 23L14 27 M2 4V28M30 4V28" transform="translate(130 623)" stroke="#285E90" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="175" y="648" font-size="24" font-weight="700" font-family="Arial" fill="#202020">WebRTC</text>
+<text x="132" y="683" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Live video and audio to browsers</text>
+<rect x="648" y="605" width="504" height="120" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M6 2H19L26 9V30H6ZM19 2V10H26M11 20L15 24L22 15" transform="translate(668 623)" stroke="#3F8641" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="713" y="648" font-size="24" font-weight="700" font-family="Arial" fill="#202020">Recording Workers</text>
+<text x="670" y="683" font-size="21" font-weight="400" font-family="Arial" fill="#505050">FFmpeg stream copy and validation</text>
+<rect x="1255" y="605" width="435" height="120" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M3 3H29V29H3Z M3 10H29M7 6H9M13 6H15M12 15L8 19L12 23M20 15L24 19L20 23" transform="translate(1275 623)" stroke="#008C81" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="1320" y="648" font-size="24" font-weight="700" font-family="Arial" fill="#202020">FastAPI</text>
+<text x="1277" y="683" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Activity, History and Saved</text>
+<path d="M448 520V563H1352V520" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M448 563 L328 563 L328 605" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(328 605) rotate(90.0)" fill="#444"/>
+<path d="M900 563 L900 605" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(900 605) rotate(90.0)" fill="#444"/>
+<text x="598" y="551" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Original camera feeds</text>
+<rect x="110" y="888" width="435" height="126" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M2 3H30V13H2ZM2 19H30V29H2ZM6 8H9M6 24H9" transform="translate(130 906)" stroke="#4C705B" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="175" y="931" font-size="24" font-weight="700" font-family="Arial" fill="#202020">System SSD</text>
+<text x="132" y="966" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Ubuntu Server and Docker</text>
+<rect x="648" y="888" width="504" height="126" rx="20" fill="#FFF8DE" stroke="#FF811B" stroke-width="1.6"/>
+<path d="M2 17L7 5H25L30 17V27H2ZM2 17H30M6 22H9M12 22H14" transform="translate(668 906)" stroke="#505050" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="713" y="931" font-size="24" font-weight="700" font-family="Arial" fill="#202020">4 TB WD Purple</text>
+<text x="670" y="966" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Original video and audio</text>
+<rect x="1255" y="888" width="435" height="126" rx="20" fill="#FFFFFF" stroke="#DEDEDE" stroke-width="1.6"/>
+<path d="M3 7C3 0 29 0 29 7C29 14 3 14 3 7V25C3 32 29 32 29 25V7 M3 16C3 23 29 23 29 16" transform="translate(1275 906)" stroke="#356892" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<text x="1320" y="931" font-size="24" font-weight="700" font-family="Arial" fill="#202020">PostgreSQL</text>
+<text x="1277" y="966" font-size="21" font-weight="400" font-family="Arial" fill="#505050">Events, segments and saved ranges</text>
+<path d="M900 725 L900 888" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(900 888) rotate(90.0)" fill="#444"/>
+<text x="914" y="793" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Write footage</text>
+<path d="M1077 725 L1077 852 H1359 V888" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(1359 888) rotate(90.0)" fill="#444"/>
+<text x="1092" y="805" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Index</text>
+<path d="M1472 725 L1472 888" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(1472 888) rotate(90.0)" fill="#444"/>
+<text x="1487" y="804" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Query index</text>
+<path d="M1152 965 H1202 V860 Q1218 852 1202 844 V695 H1255" stroke="#444" stroke-width="2" fill="none"/>
+<path d="M0 0L-11 -6V6Z" transform="translate(1255 695) rotate(0.0)" fill="#444"/>
+<text x="1214" y="773" font-size="18" font-weight="400" font-family="Arial" fill="#202020">Playback</text>
+</svg>
