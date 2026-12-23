@@ -47,6 +47,9 @@ export default function Hero() {
               <div key={item.title} className="py-3 first:pt-0 last:pb-0">
                 <p className="mb-1 text-xs font-medium text-primary">{item.title}</p>
                 <p className="text-slate-700">{item.summary}</p>
+                {item.topics && (
+                  <p className="mt-1 text-xs text-slate-600">{item.topics}</p>
+                )}
               </div>
             ))}
           </div>

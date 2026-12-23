@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 import Experience from "./components/Experience";
+import OpenSource from "./components/OpenSource";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -38,6 +39,7 @@ function HomePage() {
     <main id="main-content" className="mx-auto max-w-5xl px-4 py-10 space-y-10">
       <Hero />
       <Experience />
+      <OpenSource />
       <Projects />
       <TechnicalWriting />
       <TechnicalSkills />

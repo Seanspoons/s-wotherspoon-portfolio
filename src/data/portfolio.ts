@@ -1,7 +1,7 @@
 export type CurrentFocusItem = {
   title: string;
   summary: string;
-  topics: string;
+  topics?: string;
 };
 
 export type Experience = {
@@ -46,26 +46,38 @@ export const profile = {
     "I completed a 12-month Data Engineering co-op at Samsung R&D Canada, where I shipped production Scala/Spark pipelines, Airflow workflows and internal data tooling. I'm exploring 2027 software engineering, data engineering and backend/platform opportunities, including new-graduate roles and internships.",
 } as const;
 
+export const openSourceContributions = [
+  {
+    project: "Apache Airflow",
+    provider: "Amazon Provider",
+    merged: "November 2026",
+    title: "Fix AthenaSQLHook when no AWS connection ID is supplied",
+    summary:
+      "Fixed a crash by falling back to the Athena connection when the AWS connection ID is unset or empty. Added regression tests to verify that both cases preserve the schema, region and workgroup.",
+    tech: ["Python", "Apache Airflow", "Amazon Athena", "pytest"],
+    href: "https://github.com/apache/airflow/pull/76397",
+    hrefText: "View PR #76397",
+  },
+] as const;
+
 export const currentSnapshot: CurrentFocusItem[] = [
   {
     title: "Samsung R&D Canada",
     summary: "12-month data engineering co-op supporting the Samsung Health data platform.",
-    topics: "Budgeting • Plaid • transaction review • envelope planning",
+    topics: "GDPR analytics • DynamoDB • Tableau",
   },
   {
     title: "Production data systems",
-    summary: "Scala, Apache Spark, Airflow, Iceberg, backfills and rerun-safe processing.",
-    topics: "Collaborative kitchens • recipes • pantry • meal planning",
+    summary: "Designed Spark jobs to safely rerun failed partitions and backfill historical data.",
+    topics: "Scala • Apache Spark • Airflow • Iceberg",
   },
   {
     title: "Current work",
     summary: "Delivering a $10,000 client engagement through Alderwood Software.",
-    topics: "",
   },
   {
     title: "Availability",
     summary: "2027 opportunities • Metro Vancouver or remote within Canada",
-    topics: "",
   },
 ];
 

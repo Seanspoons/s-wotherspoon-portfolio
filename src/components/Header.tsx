@@ -11,6 +11,7 @@ export default function Header() {
 
   const navigation = [
     { href: "#experience", label: "Experience" },
+    { href: "#open-source", label: "Open Source" },
     { href: "#projects", label: "Projects" },
     { href: "#writing", label: "Writing" },
     { href: "#education", label: "Education" },
@@ -55,7 +56,7 @@ export default function Header() {
         </nav>
         </div>
 
-        <nav aria-label="Mobile navigation" className="flex items-center justify-between gap-2 pb-2 text-xs text-primary/70 md:hidden">
+        <nav aria-label="Mobile navigation" className="grid grid-cols-3 items-center justify-between gap-2 pb-2 text-center text-xs text-primary/70 min-[420px]:flex md:hidden">
           {navigation.map((item) => (
             <a key={item.href} href={navigationHref(item.href)} className="shrink-0 rounded hover:text-accent focus-visible-ring">
               {item.label}
